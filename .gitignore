@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Project specific - IMPORTANT!
+.env
+*.env
+job_hunt_data/
+*.log
+.pytest_cache/
+*.pdf
+traces.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# API Keys - DO NOT COMMIT!
+*API_KEY*
+*api_key*
