@@ -473,11 +473,7 @@ MIT License - see LICENSE file for details
 
 ## 👤 Author
 
-**[Your Name]**
-- Email: [your-email]
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [your-profile](https://linkedin.com/in/yourprofile)
-
+**admin-space**
 ---
 
 ## 🙏 Acknowledgments
